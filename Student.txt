@@ -1,0 +1,19 @@
+Student Name:Sai Ram
+Roll no:32
+Course:BCA
+
+Student Name:Jaswant
+Roll no:34
+Course:BCA
+
+Student Name:Umesh
+Roll no:35
+Course:BCA
+
+Student Name:Vamsi
+Roll no:38
+Course:BCA
+
+Student Name:Siva
+Roll no:36
+Course:BCA
